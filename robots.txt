@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://g2875277-wq.github.io/smarttools/sitemap.xml
